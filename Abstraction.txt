@@ -1,0 +1,1 @@
+Abstraction in OOP is nothing but showing the essential detials and hiding the Unnecessary implementation 
